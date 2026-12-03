@@ -1,20 +1,6 @@
 [
   {
     "Trustee": "LOGS.COM",
-    "Sale_date": "12/1/26",
-    "Sale_time": "11:30 AM",
-    "FileNo": "26-042354",
-    "PropAddress": "406 North Clark Street",
-    "PropCity": "Vandalia",
-    "PropZip": "",
-    "County": "Audrain",
-    "OpeningBid": "$44,880",
-    "vendor": "Xome",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
     "Sale_date": "12/15/26",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042562",
@@ -52,6 +38,20 @@
     "County": "Dent",
     "OpeningBid": "",
     "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "12/21/26",
+    "Sale_time": "10:00 AM",
+    "FileNo": "26-042007",
+    "PropAddress": "1857 North Main",
+    "PropCity": "Springfield",
+    "PropZip": "",
+    "County": "Greene",
+    "OpeningBid": "",
+    "vendor": "Xome",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -120,7 +120,7 @@
     "PropCity": "Grain Valley",
     "PropZip": "",
     "County": "Jackson",
-    "OpeningBid": "",
+    "OpeningBid": "$239,400",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -198,6 +198,20 @@
   {
     "Trustee": "LOGS.COM",
     "Sale_date": "12/21/26",
+    "Sale_time": "12:30 PM",
+    "FileNo": "26-042380",
+    "PropAddress": "721 Greenwood Terrace",
+    "PropCity": "Lake St Louis",
+    "PropZip": "",
+    "County": "Saint Charles",
+    "OpeningBid": "",
+    "vendor": "",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "12/21/26",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042459",
     "PropAddress": "605 Keith Street",
@@ -218,7 +232,7 @@
     "PropCity": "Saint Louis",
     "PropZip": "",
     "County": "Saint Louis",
-    "OpeningBid": "",
+    "OpeningBid": "$64,012.63",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -260,7 +274,7 @@
     "PropCity": "Black Jack",
     "PropZip": "",
     "County": "Saint Louis",
-    "OpeningBid": "",
+    "OpeningBid": "$88,750.73",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -290,6 +304,20 @@
     "County": "Saint Louis",
     "OpeningBid": "",
     "vendor": "Servicelink",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "12/21/26",
+    "Sale_time": "11:30 AM",
+    "FileNo": "26-042517",
+    "PropAddress": "4333 Gemstone Circle",
+    "PropCity": "Saint Louis",
+    "PropZip": "",
+    "County": "Saint Louis",
+    "OpeningBid": "",
+    "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
