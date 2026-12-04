@@ -29,20 +29,6 @@
   },
   {
     "Trustee": "LOGS.COM",
-    "Sale_date": "12/3/26",
-    "Sale_time": "12:30 PM",
-    "FileNo": "26-042389",
-    "PropAddress": "800 North Hickory Street",
-    "PropCity": "Salem",
-    "PropZip": "",
-    "County": "Dent",
-    "OpeningBid": "$81,000",
-    "vendor": "Auction.com",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
     "Sale_date": "12/21/26",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042007",
@@ -57,20 +43,6 @@
   },
   {
     "Trustee": "LOGS.COM",
-    "Sale_date": "12/3/26",
-    "Sale_time": "11:30 AM",
-    "FileNo": "25-040535",
-    "PropAddress": "218 South Harlin Drive",
-    "PropCity": "West Plains",
-    "PropZip": "",
-    "County": "Howell",
-    "OpeningBid": "$127,440",
-    "vendor": "Servicelink/Hudson Marshall",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
     "Sale_date": "12/10/26",
     "Sale_time": "10:00 AM",
     "FileNo": "26-041979",
@@ -80,6 +52,20 @@
     "County": "Howell",
     "OpeningBid": "",
     "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "12/10/26",
+    "Sale_time": "11:30 AM",
+    "FileNo": "25-040535",
+    "PropAddress": "218 South Harlin Drive",
+    "PropCity": "West Plains",
+    "PropZip": "",
+    "County": "Howell",
+    "OpeningBid": "",
+    "vendor": "Servicelink/Hudson Marshall",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -136,20 +122,6 @@
     "County": "Lincoln",
     "OpeningBid": "",
     "vendor": "Servicelink",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/3/26",
-    "Sale_time": "11:30 AM",
-    "FileNo": "26-041695",
-    "PropAddress": "9305 NW Rocky Point Dr",
-    "PropCity": "Weatherby Lake",
-    "PropZip": "",
-    "County": "Platte",
-    "OpeningBid": "$885,929.47",
-    "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -267,6 +239,20 @@
   },
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "12/23/26",
+    "Sale_time": "09:30 AM",
+    "FileNo": "26-042452",
+    "PropAddress": "9240 Papoose Drive",
+    "PropCity": "Saint Louis",
+    "PropZip": "",
+    "County": "Saint Louis",
+    "OpeningBid": "",
+    "vendor": "",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "12/9/26",
     "Sale_time": "11:00 AM",
     "FileNo": "25-040267",
@@ -316,7 +302,7 @@
     "PropCity": "Marshall",
     "PropZip": "",
     "County": "Saline",
-    "OpeningBid": "",
+    "OpeningBid": "$188,300",
     "vendor": "Ascribe",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
