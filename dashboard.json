@@ -1,6 +1,20 @@
 [
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "1/4/27",
+    "Sale_time": "10:00 AM",
+    "FileNo": "26-042209",
+    "PropAddress": "25522 Annies Point Road",
+    "PropCity": "Freeman",
+    "PropZip": "",
+    "County": "Cass",
+    "OpeningBid": "",
+    "vendor": "Servicelink/Hudson Marshall",
+    "status- DROP DOWN": "Cancelled",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "12/15/26",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042562",
@@ -29,6 +43,34 @@
   },
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "1/5/27",
+    "Sale_time": "10:00 AM",
+    "FileNo": "26-041627",
+    "PropAddress": "2220 Gregory Drive",
+    "PropCity": "Pacific",
+    "PropZip": "",
+    "County": "Franklin",
+    "OpeningBid": "",
+    "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "1/5/27",
+    "Sale_time": "10:00 AM",
+    "FileNo": "26-042514",
+    "PropAddress": "3134 Lake Shore Drive",
+    "PropCity": "New Haven",
+    "PropZip": "",
+    "County": "Franklin",
+    "OpeningBid": "",
+    "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "12/21/26",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042007",
@@ -38,20 +80,6 @@
     "County": "Greene",
     "OpeningBid": "",
     "vendor": "Xome",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/10/26",
-    "Sale_time": "10:00 AM",
-    "FileNo": "26-041979",
-    "PropAddress": "8954 Private Road 8209",
-    "PropCity": "West Plains",
-    "PropZip": "",
-    "County": "Howell",
-    "OpeningBid": "$317,709",
-    "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -94,20 +122,6 @@
     "County": "Lincoln",
     "OpeningBid": "$148,200",
     "vendor": "Servicelink",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/10/26",
-    "Sale_time": "12:30 PM",
-    "FileNo": "26-042049",
-    "PropAddress": "905S Lillian Avenue",
-    "PropCity": "Bolivar",
-    "PropZip": "",
-    "County": "Polk",
-    "OpeningBid": "$192,158.98",
-    "vendor": "Realty.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -204,7 +218,7 @@
     "PropCity": "Saint Louis",
     "PropZip": "",
     "County": "Saint Louis",
-    "OpeningBid": "",
+    "OpeningBid": "$160,000",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -219,6 +233,20 @@
     "PropZip": "",
     "County": "Saint Louis City",
     "OpeningBid": "$9,690",
+    "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "1/5/27",
+    "Sale_time": "11:30 AM",
+    "FileNo": "26-042473",
+    "PropAddress": "10337 Caroline Drive",
+    "PropCity": "Sainte Genevieve",
+    "PropZip": "",
+    "County": "Sainte Genevieve",
+    "OpeningBid": "",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
