@@ -192,8 +192,8 @@
     "County": "Saint Louis",
     "OpeningBid": "",
     "vendor": "Servicelink",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
+    "status- DROP DOWN": "Cancelled",
+    "Foreclosure Status": "On Hold"
   },
   {
     "Trustee": "LOGS.COM",
@@ -220,20 +220,6 @@
     "County": "Saint Louis",
     "OpeningBid": "$160,000",
     "vendor": "",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/11/26",
-    "Sale_time": "12:00 PM",
-    "FileNo": "24-040135",
-    "PropAddress": "2218 Alberta",
-    "PropCity": "Saint Louis",
-    "PropZip": "",
-    "County": "Saint Louis City",
-    "OpeningBid": "$9,690",
-    "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
