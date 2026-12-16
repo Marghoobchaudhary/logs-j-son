@@ -1,6 +1,20 @@
 [
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "1/13/27",
+    "Sale_time": "10:00 AM",
+    "FileNo": "26-042495",
+    "PropAddress": "2205 South El Centro Court",
+    "PropCity": "Columbia",
+    "PropZip": "",
+    "County": "Boone",
+    "OpeningBid": "",
+    "vendor": "",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "1/4/27",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042209",
@@ -15,20 +29,6 @@
   },
   {
     "Trustee": "LOGS.COM",
-    "Sale_date": "12/15/26",
-    "Sale_time": "10:00 AM",
-    "FileNo": "26-042562",
-    "PropAddress": "13602 Northeast 139Th Street",
-    "PropCity": "Kearney",
-    "PropZip": "",
-    "County": "Clay",
-    "OpeningBid": "",
-    "vendor": "Auction.com",
-    "status- DROP DOWN": "Cancelled",
-    "Foreclosure Status": "On Hold"
-  },
-  {
-    "Trustee": "LOGS.COM",
     "Sale_date": "12/22/26",
     "Sale_time": "09:30 AM",
     "FileNo": "26-042440",
@@ -36,7 +36,7 @@
     "PropCity": "Gladstone",
     "PropZip": "",
     "County": "Clay",
-    "OpeningBid": "",
+    "OpeningBid": "$198,352.09",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -92,7 +92,7 @@
     "PropCity": "Joplin",
     "PropZip": "",
     "County": "Jasper",
-    "OpeningBid": "",
+    "OpeningBid": "$190,684.13",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -110,20 +110,6 @@
     "vendor": "Xome",
     "status- DROP DOWN": "Cancelled",
     "Foreclosure Status": "On Hold"
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/15/26",
-    "Sale_time": "10:00 AM",
-    "FileNo": "24-040036",
-    "PropAddress": "20 Van Court",
-    "PropCity": "Hawk Point",
-    "PropZip": "",
-    "County": "Lincoln",
-    "OpeningBid": "$148,200",
-    "vendor": "Servicelink",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
   },
   {
     "Trustee": "LOGS.COM",
@@ -156,6 +142,20 @@
   {
     "Trustee": "LOGS.COM",
     "Sale_date": "12/21/26",
+    "Sale_time": "12:30 PM",
+    "FileNo": "26-042380",
+    "PropAddress": "721 Greenwood Terrace",
+    "PropCity": "Lake St Louis",
+    "PropZip": "",
+    "County": "Saint Charles",
+    "OpeningBid": "",
+    "vendor": "",
+    "status- DROP DOWN": "Postponed",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "12/28/26",
     "Sale_time": "12:30 PM",
     "FileNo": "26-042380",
     "PropAddress": "721 Greenwood Terrace",
@@ -218,7 +218,7 @@
     "PropCity": "Saint Louis",
     "PropZip": "",
     "County": "Saint Louis",
-    "OpeningBid": "",
+    "OpeningBid": "$249,525.32",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -234,8 +234,8 @@
     "County": "Saint Louis",
     "OpeningBid": "$160,000",
     "vendor": "",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
+    "status- DROP DOWN": "Cancelled",
+    "Foreclosure Status": "On Hold"
   },
   {
     "Trustee": "LOGS.COM",
@@ -250,20 +250,6 @@
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/15/26",
-    "Sale_time": "10:00 AM",
-    "FileNo": "26-041557",
-    "PropAddress": "18983 Gem Avenue",
-    "PropCity": "Marshall",
-    "PropZip": "",
-    "County": "Saline",
-    "OpeningBid": "$188,300",
-    "vendor": "Ascribe",
-    "status- DROP DOWN": "Cancelled",
-    "Foreclosure Status": "On Hold"
   },
   {
     "Trustee": "LOGS.COM",
