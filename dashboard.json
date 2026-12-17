@@ -1,6 +1,20 @@
 [
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "1/12/27",
+    "Sale_time": "01:00 PM",
+    "FileNo": "26-042251",
+    "PropAddress": "27927 State Highway A",
+    "PropCity": "Greentop",
+    "PropZip": "",
+    "County": "Adair",
+    "OpeningBid": "",
+    "vendor": "Servicelink/Hudson Marshall loan",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "1/13/27",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042495",
@@ -10,6 +24,20 @@
     "County": "Boone",
     "OpeningBid": "",
     "vendor": "",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "1/5/27",
+    "Sale_time": "12:00 PM",
+    "FileNo": "25-040277",
+    "PropAddress": "2908 Francis Street",
+    "PropCity": "Saint Joseph",
+    "PropZip": "",
+    "County": "Buchanan",
+    "OpeningBid": "",
+    "vendor": "Ascribe",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -38,6 +66,20 @@
     "County": "Clay",
     "OpeningBid": "$198,352.09",
     "vendor": "",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "1/12/27",
+    "Sale_time": "10:00 AM",
+    "FileNo": "26-041419",
+    "PropAddress": "217 North Main Street",
+    "PropCity": "Cardwell",
+    "PropZip": "",
+    "County": "Dunklin",
+    "OpeningBid": "",
+    "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -113,6 +155,20 @@
   },
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "1/12/27",
+    "Sale_time": "10:00 AM",
+    "FileNo": "26-041811",
+    "PropAddress": "22776 Pioneer Dr",
+    "PropCity": "Lebanon",
+    "PropZip": "",
+    "County": "Laclede",
+    "OpeningBid": "",
+    "vendor": "Servicelink/Hudson Marshall",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "1/5/27",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042531",
@@ -122,6 +178,20 @@
     "County": "New Madrid",
     "OpeningBid": "",
     "vendor": "",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "1/12/27",
+    "Sale_time": "12:30 PM",
+    "FileNo": "24-039639",
+    "PropAddress": "8424 North Ava Avenue",
+    "PropCity": "Kansas City",
+    "PropZip": "",
+    "County": "Platte",
+    "OpeningBid": "",
+    "vendor": "servicelink",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -176,38 +246,10 @@
     "PropCity": "Park Hills",
     "PropZip": "",
     "County": "Saint Francois",
-    "OpeningBid": "",
+    "OpeningBid": "$70,800",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/16/26",
-    "Sale_time": "09:30 AM",
-    "FileNo": "25-040268",
-    "PropAddress": "4364 Debra Kay Lane",
-    "PropCity": "Affton",
-    "PropZip": "",
-    "County": "Saint Louis",
-    "OpeningBid": "$108,677.79",
-    "vendor": "",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/16/26",
-    "Sale_time": "09:30 AM",
-    "FileNo": "26-042441",
-    "PropAddress": "2255 North Warson Road",
-    "PropCity": "Saint Louis",
-    "PropZip": "",
-    "County": "Saint Louis",
-    "OpeningBid": "",
-    "vendor": "Servicelink",
-    "status- DROP DOWN": "Cancelled",
-    "Foreclosure Status": "On Hold"
   },
   {
     "Trustee": "LOGS.COM",
@@ -249,20 +291,6 @@
     "OpeningBid": "",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/16/26",
-    "Sale_time": "11:30 AM",
-    "FileNo": "26-041483",
-    "PropAddress": "423 West Mckinley Avenue",
-    "PropCity": "Bernie",
-    "PropZip": "",
-    "County": "Stoddard",
-    "OpeningBid": "",
-    "vendor": "Auction.com",
-    "status- DROP DOWN": "Cancelled",
     "Foreclosure Status": ""
   },
   {
