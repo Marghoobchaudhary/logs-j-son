@@ -8,7 +8,7 @@
     "PropCity": "Greentop",
     "PropZip": "",
     "County": "Adair",
-    "OpeningBid": "",
+    "OpeningBid": "$163,898",
     "vendor": "Servicelink/Hudson Marshall loan",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -64,7 +64,7 @@
     "PropCity": "Gladstone",
     "PropZip": "",
     "County": "Clay",
-    "OpeningBid": "$198,352.09",
+    "OpeningBid": "$198,343.42",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -163,6 +163,20 @@
     "PropZip": "",
     "County": "Jasper",
     "OpeningBid": "$190,684.13",
+    "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "1/13/27",
+    "Sale_time": "01:00 PM",
+    "FileNo": "26-042208",
+    "PropAddress": "3845 Red Bud Drive",
+    "PropCity": "Imperial",
+    "PropZip": "",
+    "County": "Jefferson",
+    "OpeningBid": "",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -277,7 +291,7 @@
     "OpeningBid": "$249,525.32",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
-    "Foreclosure Status": ""
+    "Foreclosure Status": "On Hold"
   },
   {
     "Trustee": "LOGS.COM",
@@ -358,7 +372,7 @@
     "PropCity": "Bernie",
     "PropZip": "",
     "County": "Stoddard",
-    "OpeningBid": "",
+    "OpeningBid": "$54,000",
     "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
