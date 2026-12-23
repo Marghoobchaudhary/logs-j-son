@@ -57,20 +57,6 @@
   },
   {
     "Trustee": "LOGS.COM",
-    "Sale_date": "12/22/26",
-    "Sale_time": "09:30 AM",
-    "FileNo": "26-042440",
-    "PropAddress": "1914 Northeast 68th Street",
-    "PropCity": "Gladstone",
-    "PropZip": "",
-    "County": "Clay",
-    "OpeningBid": "$198,343.42",
-    "vendor": "",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
     "Sale_date": "1/12/27",
     "Sale_time": "10:00 AM",
     "FileNo": "26-041419",
@@ -136,20 +122,6 @@
     "County": "Jackson",
     "OpeningBid": "",
     "vendor": "Servicelink/Hudson Marshall",
-    "status- DROP DOWN": "",
-    "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/22/26",
-    "Sale_time": "10:00 AM",
-    "FileNo": "26-042590",
-    "PropAddress": "930 North Moffet Avenue",
-    "PropCity": "Joplin",
-    "PropZip": "",
-    "County": "Jasper",
-    "OpeningBid": "$190,684.13",
-    "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
@@ -276,6 +248,20 @@
     "County": "Saint Louis",
     "OpeningBid": "",
     "vendor": "",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
+    "Sale_date": "1/11/27",
+    "Sale_time": "09:30 AM",
+    "FileNo": "26-041808",
+    "PropAddress": "9013 Midland Blvd",
+    "PropCity": "Saint Louis",
+    "PropZip": "",
+    "County": "Saint Louis",
+    "OpeningBid": "",
+    "vendor": "Servicelink/Hudson Marshall",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
