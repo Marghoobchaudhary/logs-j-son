@@ -43,6 +43,20 @@
   },
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "1/12/27",
+    "Sale_time": "12:00 PM",
+    "FileNo": "26-042136",
+    "PropAddress": "216 West Market Street",
+    "PropCity": "Saint Joseph",
+    "PropZip": "",
+    "County": "Buchanan",
+    "OpeningBid": "$141,450",
+    "vendor": "Servicelink/Hudson Marshall",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "1/4/27",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042209",
@@ -176,7 +190,7 @@
     "PropCity": "Kansas City",
     "PropZip": "",
     "County": "Platte",
-    "OpeningBid": "$145,550",
+    "OpeningBid": "$0",
     "vendor": "Servicelink",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -208,20 +222,6 @@
     "vendor": "",
     "status- DROP DOWN": "Cancelled",
     "Foreclosure Status": ""
-  },
-  {
-    "Trustee": "LOGS.COM",
-    "Sale_date": "12/23/26",
-    "Sale_time": "09:30 AM",
-    "FileNo": "26-042452",
-    "PropAddress": "9240 Papoose Drive",
-    "PropCity": "Saint Louis",
-    "PropZip": "",
-    "County": "Saint Louis",
-    "OpeningBid": "$160,000",
-    "vendor": "",
-    "status- DROP DOWN": "Cancelled",
-    "Foreclosure Status": "On Hold"
   },
   {
     "Trustee": "LOGS.COM",
