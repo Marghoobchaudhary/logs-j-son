@@ -183,6 +183,20 @@
   },
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "1/26/27",
+    "Sale_time": "09:30 AM",
+    "FileNo": "26-042355",
+    "PropAddress": "1023 Shawnee Avenue",
+    "PropCity": "Seneca",
+    "PropZip": "",
+    "County": "Newton",
+    "OpeningBid": "",
+    "vendor": "Servicelink",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "1/12/27",
     "Sale_time": "12:30 PM",
     "FileNo": "24-039639",
