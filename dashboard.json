@@ -15,6 +15,20 @@
   },
   {
     "Trustee": "LOGS.COM",
+    "Sale_date": "1/21/27",
+    "Sale_time": "11:00 AM",
+    "FileNo": "25-041031",
+    "PropAddress": "1012 2nd Street",
+    "PropCity": "Washburn",
+    "PropZip": "",
+    "County": "Barry",
+    "OpeningBid": "",
+    "vendor": "Servicelink",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "LOGS.COM",
     "Sale_date": "1/13/27",
     "Sale_time": "10:00 AM",
     "FileNo": "26-042495",
@@ -36,7 +50,7 @@
     "PropCity": "Saint Joseph",
     "PropZip": "",
     "County": "Buchanan",
-    "OpeningBid": "",
+    "OpeningBid": "$75,600",
     "vendor": "Ascribe",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -134,7 +148,7 @@
     "PropCity": "Grandview",
     "PropZip": "",
     "County": "Jackson",
-    "OpeningBid": "",
+    "OpeningBid": "$277,200",
     "vendor": "Servicelink",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -148,7 +162,7 @@
     "PropCity": "Independence",
     "PropZip": "",
     "County": "Jackson",
-    "OpeningBid": "",
+    "OpeningBid": "$87,731.75",
     "vendor": "Servicelink/Hudson Marshall",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -204,7 +218,7 @@
     "PropCity": "New Madrid",
     "PropZip": "",
     "County": "New Madrid",
-    "OpeningBid": "",
+    "OpeningBid": "$57,056.3",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -260,7 +274,7 @@
     "PropCity": "Saint Louis",
     "PropZip": "",
     "County": "Saint Louis",
-    "OpeningBid": "",
+    "OpeningBid": "$113,637.31",
     "vendor": "Xome",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
